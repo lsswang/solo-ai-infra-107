@@ -1,0 +1,16 @@
+# build products
+build/
+*.o
+*.so
+*.dylib
+
+# generated scenario data (regenerated deterministically by python/scenario.py)
+data/*.bin
+
+# vendored Python driver (installed on demand; see README)
+vendor/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
